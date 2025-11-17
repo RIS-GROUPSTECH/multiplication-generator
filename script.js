@@ -10,7 +10,6 @@ document.addEventListener('DOMContentLoaded', () => {
             tableOutput.innerHTML = '<p style="color: red;">Please enter a valid positive number.</p>';
             return;
         }
-
         tableOutput.innerHTML = ''; // Clear previous table. If the input is valid, this line clears any previous content within the tableOutput area, preparing it for the new results [1]
         for (let i = 1; i <= 12; i++) {
             const result = number * i;// 	Inside the loop, this line calculates the current multiplication result (e.g., number × 1, then number × 2, up to number × 10) [1]
